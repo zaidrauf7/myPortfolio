@@ -1,0 +1,480 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+}
+header {
+  width: 100%;
+  height: 100vh;
+  background: radial-gradient(
+    circle at top left,
+    rgba(169, 138, 37, 0.858) 10%,
+    rgb(148, 103, 66) 15%,
+    rgb(23, 47, 67) 25%
+  );
+  /* display: flex; */
+}
+.menu-icon {
+  display: none;
+}
+.navbar {
+  width: 100%;
+  height: 12vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  /* flex-wrap: wrap; */
+  justify-content: space-between;
+  padding-left: 10vh;
+  padding-right: 10vh;
+  box-sizing: border-box;
+  font-weight: 600;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 4.5vh;
+  align-items: center;
+}
+.nav-buttons a {
+  text-decoration: none;
+  color: white;
+}
+.nav-buttons button {
+  background-color: transparent;
+  border: 1px solid white;
+  padding: 2vh 3vh;
+  color: white;
+  font-weight: 500;
+}
+.main-section {
+  width: 100%;
+  height: 70vh;
+  display: flex;
+}
+.left-header {
+  width: 50%;
+  height: auto;
+  /* border: 1px solid white; */
+}
+.header-heading {
+  color: white;
+  width: 85%;
+  height: 22vh;
+  /* border: 1px solid white; */
+  margin-left: 10vh;
+  margin-top: 12vh;
+  line-height: 1.5;
+  overflow: hidden;
+}
+.header-heading h1 {
+  font-size: 36px;
+  animation-name: top01;
+  animation-duration: 2.5s;
+}
+@keyframes top01 {
+  0% {
+    margin-top: 30vh;
+  }
+  100% {
+    margin-top: 0vh;
+  }
+}
+.header-para {
+  color: white;
+  width: 85%;
+  height: 14vh;
+  /* border: 1px solid lightgray; */
+  line-height: 1.4;
+  margin-left: 10vh;
+  margin-top: 5vh;
+  overflow: hidden;
+}
+.header-para p {
+  animation-name: top02;
+  animation-duration: 2.5s;
+}
+@keyframes top02 {
+  0% {
+    margin-top: 19vh;
+  }
+  100% {
+    margin-top: 0vh;
+  }
+}
+
+.two-button {
+  width: 50vh;
+  height: 15vh;
+  display: flex;
+  justify-content: start;
+  /* border: 1px solid white; */
+  margin-left: 10vh;
+  margin-top: 5vh;
+  overflow: hidden;
+}
+.same button {
+  padding: 2.4vh 3.4vh;
+  color: white;
+  border-radius: 0.4vh;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+  animation-name: top03;
+  animation-duration: 1.5s;
+}
+@keyframes top03 {
+  0% {
+    margin-top: 30vh;
+  }
+}
+
+.button1 button {
+  background-color: rgb(226, 90, 112);
+  border: 1.5px solid rgb(226, 90, 112);
+}
+.button1 button:hover {
+  background-color: transparent;
+  border: 1.5px solid white;
+  transition: 0.3s;
+}
+.button2 button {
+  background-color: transparent;
+  border: 1.5px solid white;
+  margin-left: 5vh;
+}
+.button2 button:hover {
+  background-color: rgb(226, 90, 112);
+  border: 1.5px solid rgb(226, 90, 112);
+  transition: 0.3s;
+}
+.right-header {
+  width: 50%;
+  height: 70vh;
+  /* border: 1px solid white; */
+  margin-left: 6%;
+  margin-top: 13vh;
+ 
+}
+.right-header img {
+  width: 80%;
+  height: 80%;
+  object-fit: cover;
+  border-radius: 0.4vh;
+  animation-name: hover;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate-reverse;
+}
+@keyframes hover{
+  0%{
+    margin-top: 6vh;
+  }
+  100%{
+    margin-top: 0vh;
+  }
+}
+
+@media screen and (max-width: 1140px) {
+  header {
+    width: 100%;
+    height: 170vh;
+    background: radial-gradient(
+      circle at top left,
+      rgba(169, 138, 37, 0.858) 10%,
+      rgb(148, 103, 66) 15%,
+      rgb(23, 47, 67) 25%
+    );
+    /* display: flex; */
+  }
+  .main-section {
+    width: 90%;
+    height: 70vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .left-header {
+    width: 100%;
+    height: auto;
+    /* border: 1px solid white; */
+  }
+  .header-heading {
+    color: white;
+    width: 85%;
+    height: 22vh;
+    /* border: 1px solid white; */
+    margin-left: 10vh;
+    margin-top: 12vh;
+    line-height: 1.5;
+    overflow: hidden;
+  }
+  .header-heading h1 {
+    font-size: 36px;
+    animation-name: top01;
+    animation-duration: 2.5s;
+  }
+  .header-para {
+    color: white;
+    width: 85%;
+    height: 14vh;
+    /* border: 1px solid lightgray; */
+    line-height: 1.4;
+    margin-left: 10vh;
+    margin-top: 5vh;
+    overflow: hidden;
+  }
+  .header-para p {
+    animation-name: top02;
+    animation-duration: 2.5s;
+  }
+  .two-button {
+    width: 50vh;
+    height: 15vh;
+    display: flex;
+    justify-content: start;
+
+    /* border: 1px solid white; */
+    margin-left: 10vh;
+    margin-top: 5vh;
+  }
+  .same button {
+    padding: 2.4vh 3.4vh;
+    color: white;
+    border-radius: 0.4vh;
+    font-weight: 600;
+  }
+  .button1 button {
+    background-color: rgb(226, 90, 112);
+    border: 1.5px solid rgb(226, 90, 112);
+  }
+  .button2 button {
+    background-color: transparent;
+    border: 1.5px solid white;
+    margin-left: 5vh;
+  }
+  .right-header {
+    width: 100%;
+    /* height: 70vh; */
+    margin-left: 15%;
+    /* align-self: center; */
+    margin-top: 7vh;
+  }
+  .right-header img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+@media screen and (max-width: 850px) {
+  header {
+    width: 100%;
+    height: 160vh;
+    background: radial-gradient(
+      circle at top left,
+      rgba(169, 138, 37, 0.858) 10%,
+      rgb(148, 103, 66) 15%,
+      rgb(23, 47, 67) 25%
+    );
+    /* display: flex; */
+  }
+  .navbar {
+    width: 100%;
+    height: 12vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    /* flex-wrap: wrap; */
+    justify-content: space-between;
+    padding-left: 10vh;
+    padding-right: 10vh;
+    box-sizing: border-box;
+    font-weight: 600;
+  }
+
+  .main-section {
+    width: 90%;
+    height: 70vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .left-header {
+    width: 100%;
+    height: auto;
+    /* border: 1px solid white; */
+  }
+  .header-heading {
+    color: white;
+    width: 85%;
+    height: 22vh;
+    /* border: 1px solid white; */
+    margin-left: 10vh;
+    margin-top: 12vh;
+    line-height: 1.5;
+    overflow: hidden;
+  }
+  .header-heading h1 {
+    font-size: 36px;
+    animation-name: top01;
+    animation-duration: 2.5s;
+  }
+  .header-para {
+    color: white;
+    width: 85%;
+    height: 14vh;
+    /* border: 1px solid lightgray; */
+    line-height: 1.4;
+    margin-left: 10vh;
+    margin-top: 5vh;
+    overflow: hidden;
+  }
+  .header-para p {
+    animation-name: top02;
+    animation-duration: 2.5s;
+  }
+  .two-button {
+    width: 50vh;
+    height: 15vh;
+    display: flex;
+    justify-content: start;
+
+    /* border: 1px solid white; */
+    margin-left: 10vh;
+    margin-top: 5vh;
+  }
+  .same button {
+    padding: 2.4vh 3.4vh;
+    color: white;
+    border-radius: 0.4vh;
+    font-weight: 600;
+  }
+  .button1 button {
+    background-color: rgb(226, 90, 112);
+    border: 1.5px solid rgb(226, 90, 112);
+  }
+  .button2 button {
+    background-color: transparent;
+    border: 1.5px solid white;
+    margin-left: 5vh;
+  }
+  .right-header {
+    width: 100%;
+    /* height: 70vh; */
+    margin-left: 15%;
+    /* align-self: center; */
+    margin-top: 7vh;
+  }
+  .right-header img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+@media (max-width: 775px) {
+  .menu-icon {
+    display: block;
+  }
+  .menu-icon a {
+    color: white;
+  }
+  .nav-buttons {
+    display: none;
+  }
+  .navbar {
+    width: 100%;
+    height: 12vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    /* flex-wrap: wrap; */
+    /* justify-content: space-between; */
+    padding-left: 4vh;
+    padding-right: 10vh;
+    box-sizing: border-box;
+    font-weight: 600;
+  }
+  .main-section {
+    width: 90%;
+    height: 70vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 2vh;
+    /* border: 1px solid white; */
+    /* padding-left: 0px; */
+  }
+  .header-heading {
+    color: white;
+    width: 85%;
+    height: 16vh;
+    /* border: 1px solid white; */
+    margin-left: 2vh;
+    margin-top: 12vh;
+    line-height: 1.5;
+    overflow: hidden;
+  }
+  .header-heading h1 {
+    font-size: 24px;
+    animation-name: top01;
+    animation-duration: 2.5s;
+  }
+  .header-para {
+    color: white;
+    width: 85%;
+    height: 16vh;
+    /* border: 1px solid lightgray; */
+    line-height: 1.4;
+    margin-left: 2vh;
+    margin-top: 5vh;
+    overflow: hidden;
+  }
+
+  .two-button {
+    width: 90%;
+    height: 18vh;
+    display: flex;
+    justify-content: start;
+    flex-wrap: wrap;
+
+    /* border: 1px solid white; */
+    margin-left: 2vh;
+    margin-top: 5vh;
+  }
+  .same button {
+    padding: 2.4vh 3.4vh;
+    color: white;
+    border-radius: 0.4vh;
+    font-weight: 600;
+  }
+  .button2 button {
+    padding: 2.4vh 3.6vh;
+    background-color: transparent;
+    border: 1.5px solid white;
+    margin-left: 3vh;
+    margin-top: 0vh;
+
+  }
+  .right-header {
+    width: 100%;
+    /* height: 70vh; */
+    margin-left: 5%;
+    /* align-self: center; */
+    margin-top: 7vh;
+  }
+  .right-header img {
+    width: 100%;
+    height: 100%;
+  }
+}
+@media (max-width: 380px){
+  .button2 button {
+    padding: 2.4vh 3.6vh;
+    background-color: transparent;
+    border: 1.5px solid white;
+    margin-left: 0vh;
+    margin-top: 2vh;
+
+  }
+}
